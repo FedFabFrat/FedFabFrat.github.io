@@ -13,7 +13,7 @@ pagetitle: "Research"
 
 *with* <a href="https://sites.google.com/view/fbontadini/home" target="_blank">*Filippo Bontadini*</a> *and* <a href="https://sites.google.com/view/francescovona/home" target="_blank">*Francesco Vona*</a>
 
-(doi: 10.1007/s10640-026-01138-6)(<a href="https://feem-media.s3.eu-central-1.amazonaws.com/wp-content/uploads/NDL2024-23-1.pdf" target="_blank">Most recent draft</a>)
+(doi: 10.1007/s10640-026-01138-6)(<a href="Frattini_Vona_Bontadini_ERE_2026.pdf#" class="download" target="_blank" title="_CF_CA_JLEO">Accepted version</a>)(<a href="https://dataverse.harvard.edu/dataset.xhtml?persistentId=doi:10.7910/DVN/6CJBSV" target="_blank">replication package</a>)
 
 ***Environmental and Resource Economics (forthcoming)***
 

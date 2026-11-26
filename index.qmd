@@ -23,7 +23,7 @@ Applied economist working on:
 This is my <a href="cv_fff.pdf#" class="download" target="_blank" title="Download CV as PDF">CV</a>, while this is a detailed outline of my current <a href="https://fedfabfrat.github.io/research.html">research projects</a>, and this is a list of the <a href="https://fedfabfrat.github.io/teaching.html">courses</a> I taught.
 
 #### **News**: 
-- **Does Green Re-industrialization Pay off? Impacts on Employment, Wages and Productivity**, *with* <a href="https://sites.google.com/view/fbontadini/home" target="_blank">*Filippo Bontadini*</a> *and* <a href="https://sites.google.com/view/francescovona/home" target="_blank">*Francesco Vona*</a>, accepted at ***Environmental and Resource Economics***
+- **Does Green Re-industrialization Pay off? Impacts on Employment, Wages and Productivity**, *with* <a href="https://sites.google.com/view/fbontadini/home" target="_blank">*Filippo Bontadini*</a> *and* <a href="https://sites.google.com/view/francescovona/home" target="_blank">*Francesco Vona*</a>, forthcoming at ***Environmental and Resource Economics***
 
 - **Concurrent Elections, Candidate Entry, and Local Competition**, published at ***Public Choice***
 
@@ -73,6 +73,8 @@ Applied economist working on:
 This is my <a href="cv_fff.pdf#" class="download" target="_blank" title="Download CV as PDF">CV</a>, while this is a detailed outline of my current <a href="https://fedfabfrat.github.io/research.html">research projects</a>, and this is a list of the <a href="https://fedfabfrat.github.io/teaching.html">courses</a> I taught.
 
 #### **News**: 
+- **Does Green Re-industrialization Pay off? Impacts on Employment, Wages and Productivity**, *with* <a href="https://sites.google.com/view/fbontadini/home" target="_blank">*Filippo Bontadini*</a> *and* <a href="https://sites.google.com/view/francescovona/home" target="_blank">*Francesco Vona*</a>, forthcoming at ***Environmental and Resource Economics***
+
 - **Concurrent Elections, Candidate Entry, and Local Competition**, published at ***Public Choice***
 
 - **Eroding Civic Capital: How Persistent Organised Crime Diminishes Tax Compliance**,
