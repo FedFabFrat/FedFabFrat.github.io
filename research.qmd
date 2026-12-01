@@ -157,18 +157,40 @@ implications for institutional performance and economic development.
 </details>
 :::
 
-### Selected Work in Progress
-
 ::: {.paper}
 **Skills and job mobility in the green transition: Evidence from Italy**
 
 *with* *Martino Kuntze*, *Irene Brunetti*, *Andrea Ricci* *and* <a href="https://sites.google.com/view/francescovona/home" target="_blank">*Francesco Vona*</a>
 
-*Status: writing first draft*
+(<a href="https://oa.inapp.gov.it/server/api/core/bitstreams/2e5964e1-5ffa-44ae-b804-8342f9ef03a5/content" target="_blank">Most recent draft</a>)
+
+*Status: to be submitted*
+
+<details close>
+<summary>*Abstract*</summary> We study how differences in skill requirements between occupations shape worker mobility during the green transition. Using about 13 million job-to-job transitions from a representative sample of Italian administrative data (2012-2023), combined with survey information on occupational skills, we estimate a gravity model of flows between 4-digit occupations. A one-standard-deviation increase in skill distance reduces worker flows by roughly 60%. Which skills matter differs across occupations: marginally green occupations tolerate gaps in green-specific skills but not in general capabilities, whereas green-core occupations appear less forgiving of skill mismatch, especially in terms of green skills. Exits from brown occupations, in turn, are eased along the general-skills margin. The analysis of gravity-model fixed effects suggests that green occupations attract workers mainly because they are easy to enter, not because they are more rewarding. At the individual level, the likelihood of green entry declines with skill distance and varies with prior occupation and gender. Workers leaving brown occupations face higher non-employment and are more likely to change 2-digit occupation.
+</details>
+:::
+
+### Selected Work in Progress
+
+::: {.paper}
+**Willingness to Pay for Public Goods in the Presence of Private Substitutes**
+
+*with* <a href="https://sites.google.com/view/francesco-barilari/home" target="_blank">*Francesco Barilari*</a>, <a href="https://sites.google.com/view/francescacalamunci/home" target="_blank">*Francesca Maria Calamunci*</a> *and* <a href="https://sites.google.com/view/diegozambiasi/home" target="_blank">*Diego Zambiasi*</a>
+
+*Status: completing analysis*
+:::
+
+::: {.paper}
+**Returns to Occupational Switching in the Green Transition: Evidence from Administrative Data**
+
+*with* *Martino Kuntze*, *Irene Brunetti*, *Andrea Ricci* *and* <a href="https://sites.google.com/view/francescovona/home" target="_blank">*Francesco Vona*</a>
+
+*Status: completing analysis*
 :::
 
 ::: {.paper}
 **Organized Crime, Institutions, and School performance: Evidence from Anti-Mafia Dissolutions**
 
-*Status: completing analysis*
+*Status: restructuring*
 :::
