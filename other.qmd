@@ -22,4 +22,30 @@ New Dermot Kennedy's album, *The Weight of the Woods*, is out! (*<a href="https:
 
 * *Carrickfergus (cover)*, (*<a href="https://www.youtube.com/watch?v=tFAeqs03fdk" target="_blank">**listen!**</a>*)
 
+</div>
+
+<br />
+
+# Books
+
+Currently reading:
+
+* *Protocols*, Andrew D. Huberman
+
+* *The Cicero Trilogy*, Robert Harris
+
+* *Good Inside*, Becky Kennedy
+
+* *The Daily Stoic*, Ryan Holiday
+
+* *The Hidden Wealth of Nations*, Gabriel Zucman
+
+<br />
+
+# Visual Art
+
+Small things I make with code, for fun.
+
+* *Two Lights to the Moon*, (*<a href="visual_art/two_lights_to_the_moon.html" target="_blank">**watch!**</a>*): an animated scene made entirely of coloured text characters. Unofficial fan-made tribute to *Cyberpunk: Edgerunners*. Sound on.
+
 <br />
