@@ -46,6 +46,8 @@ Currently reading:
 
 Small things I make with code, for fun.
 
-* *Two Lights to the Moon*, (*<a href="visual_art/two_lights_to_the_moon.html" target="_blank">**watch!**</a>*): an animated scene made entirely of coloured text characters. Unofficial fan-made tribute to *Cyberpunk: Edgerunners*. Sound on.
+* *<a href="visual_art/two_lights_to_the_moon.html" target="_blank">**Two Lights to the Moon**</a>*
+
+* *<a href="visual_art/a_brief_respite.html" target="_blank">**A Brief Respite**</a>*
 
 <br />
